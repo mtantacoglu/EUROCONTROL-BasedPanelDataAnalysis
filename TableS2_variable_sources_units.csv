@@ -1,0 +1,8 @@
+Variable,Dataset,Source column,Original unit,Denominator used
+CO2,co2_emissions_by_state,CO2_QTY_TONNES,"tonnes, monthly total, IFR flights departing the state (full flight, SET model)",-
+DEPARTING_FLIGHTS (TF),co2_emissions_by_state,TF,"number of departing IFR flights, monthly total",-
+PREDEP_DELAY,atc_pre_departure_delays,DLY_ATC_PRE_3 (airline/CODA source; _2 if PREDEP_SOURCE='airport'),"minutes, daily total per airport (IATA code 89)",FLT_DEP_3 (same file)
+AIRPORT_DELAY,apt_dly,DLY_APT_ARR_1,"minutes, daily total per airport",FLT_ARR_1 (same file)
+ENROUTE_DELAY,ert_dly_fir,DLY_ERT_1,"minutes, daily total per FIR",FLT_ERT_1 (same file)
+ASMA_TIME,asma_additional_time,TOTAL_ADD_TIME_MIN,"minutes, monthly total per airport",TOTAL_REF_NB_FL (same file)
+TAXI_OUT_TIME,taxi_out_additional_time,TOTAL_ADD_TIME_MIN,"minutes, monthly total per airport",TOTAL_REF_NB_FL (same file)

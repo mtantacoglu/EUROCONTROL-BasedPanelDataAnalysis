@@ -1,0 +1,44 @@
+State,Mean departing flights per month,Months reported: PD,Months reported: AD,Months reported: ED,Months reported: ASMA,Months reported: TO,Months in estimation sample,Status
+Austria,11358,72,72,72,72,72,72,Included
+Belgium,11201,72,72,72,72,72,72,Included
+Bulgaria,3292,72,72,72,72,72,72,Included
+Canary Islands,15557,72,72,72,72,72,72,Included
+Croatia,4551,72,72,72,69,72,69,Included; months dropped where ASMA missing
+Czechia,5267,72,72,72,72,72,72,Included
+Denmark,11701,72,72,72,72,72,72,Included
+Estonia,1537,72,72,72,72,72,72,Included
+Finland,7062,72,72,72,72,72,72,Included
+France,65005,72,72,72,72,72,72,Included
+Germany,69875,72,72,72,72,72,72,Included
+Greece,22451,72,72,72,72,72,72,Included
+Hungary,4392,72,72,72,72,72,72,Included
+Ireland,9799,72,72,72,72,72,72,Included
+Italy,58777,72,72,72,72,72,72,Included
+Latvia,2252,72,72,72,72,72,72,Included
+Lithuania,2151,72,72,72,11,16,11,"Included; months dropped where ASMA, TO missing"
+Luxembourg,2590,72,72,72,72,72,72,Included
+Malta,2250,72,72,72,72,71,71,Included; months dropped where TO missing
+Netherlands,22197,72,72,72,72,72,72,Included
+Norway,24654,72,72,72,72,72,72,Included
+Poland,16483,72,72,72,72,72,72,Included
+Portugal,17260,72,72,72,72,72,72,Included
+Romania,7572,72,72,72,72,72,72,Included
+Slovakia,1119,71,72,72,72,72,71,Included; months dropped where PD missing
+Slovenia,913,72,72,72,72,72,72,Included
+Spain,61419,72,72,72,72,72,72,Included
+Sweden,14062,72,72,72,72,72,72,Included
+Switzerland,16588,72,72,72,72,72,72,Included
+Türkiye,50578,72,72,72,60,60,60,"Included; months dropped where ASMA, TO missing"
+United Kingdom,75440,72,72,72,72,72,72,Included
+Albania,1878,71,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Armenia,1348,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Bosnia and Herzegovina,814,71,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Cyprus,3168,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Georgia,1879,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Iceland,1722,25,0,24,12,12,0,Excluded: AD not reported; ASMA and TO only 12 months
+Kosovo,939,0,0,0,0,0,0,Excluded: no operational indicators reported
+"Republic of Moldova",1051,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Monaco,45,0,0,0,0,0,0,Excluded: no operational indicators reported
+Montenegro,907,71,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+North Macedonia,808,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
+Serbia,3061,72,72,72,0,0,0,Excluded: ASMA and taxi-out not reported
